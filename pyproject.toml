@@ -22,9 +22,13 @@ classifiers = [
     "Programming Language :: Python :: 3.14",
 ]
 dynamic = ["version"]
+dependencies = ["sphinx-markdown-builder"]
 
 [project.urls]
 Repository = "https://github.com/ftnext/sphinx-deck"
 
 [tool.setuptools.dynamic]
 version = { attr = "sphinx_deck.__version__" }
+
+[tool.ruff]
+extend-exclude = ["tests/roots"]
