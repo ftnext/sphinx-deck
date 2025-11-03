@@ -31,4 +31,4 @@ Repository = "https://github.com/ftnext/sphinx-deck"
 version = { attr = "sphinx_deck.__version__" }
 
 [tool.ruff]
-extend-exclude = ["tests/roots"]
+extend-exclude = ["tests/roots", "example"]
